@@ -1,14 +1,19 @@
-# SIIL Ostomy — Open Data, Multilingual Guides & Public MCP Endpoints
+# SIIL Ostomy — Open Research Data, Multilingual Guides & Public MCP Servers
 
 [![Zenodo DOI](https://zenodo.org/badge/DOI/10.5281/zenodo.25082153.svg)](https://doi.org/10.5281/zenodo.25082153)
-[![License: CC BY 4.0](https://img.shields.io/badge/Dataset-CC%20BY%204.0-lightgrey.svg)](https://creativecommons.org/licenses/by/4.0/)
+[![Figshare DOI](https://img.shields.io/badge/Figshare_DOI-10.6084/m9.figshare.35335981.v1-blue.svg)](https://doi.org/10.6084/m9.figshare.35335981.v1)
+[![License: CC BY 4.0](https://img.shields.io/badge/Dataset-CC_BY_4.0-lightgrey.svg)](https://creativecommons.org/licenses/by/4.0/)
+[![Store MCP Glama](https://glama.ai/mcp/connectors/com.siilostomy/store/badges/score.svg)](https://glama.ai/mcp/connectors/com.siilostomy/store)
+[![Guides MCP Glama](https://glama.ai/mcp/connectors/com.siilostomy/guides/badges/score.svg)](https://glama.ai/mcp/connectors/com.siilostomy/guides)
 
 **SIIL Ostomy** is a Spanish adaptive clothing brand dedicated exclusively to people living with a **colostomy, ileostomy, or urostomy** — designing discreet ostomy support belts, wraps, bag covers, high-waisted ostomy underwear, lingerie, swimwear, and stoma protectors across **20 languages**.
 
 ## Open Research & Permanent Scientific Dataset
 
-- **Repository:** [Siilostomy/ostomy-garment-fit-size-dataset-2026](https://github.com/Siilostomy/ostomy-garment-fit-size-dataset-2026) (`CC BY 4.0`, Frictionless Data Package, `n = 46,580` anonymised ostomy garment units across 20+ countries)
+- **Canonical Dataset Repository:** [Siilostomy/ostomy-garment-fit-size-dataset-2026](https://github.com/Siilostomy/ostomy-garment-fit-size-dataset-2026) (`CC BY 4.0`, Frictionless Data Package + MLCommons Croissant 1.0 + CodeMeta 3.0, `n = 46,580` anonymised ostomy garment units across 20+ countries)
 - **Permanent CERN / Zenodo DOI:** [https://doi.org/10.5281/zenodo.25082153](https://doi.org/10.5281/zenodo.25082153) (Concept DOI: [10.5281/zenodo.25082152](https://doi.org/10.5281/zenodo.25082152))
+- **Permanent Figshare Companion DOI:** [https://doi.org/10.6084/m9.figshare.35335981.v1](https://doi.org/10.6084/m9.figshare.35335981.v1)
+- **Scholarly Knowledge Graphs:** [OpenAlex (Zenodo W7250403014)](https://openalex.org/W7250403014) · [OpenAlex (Figshare W7252389438)](https://openalex.org/W7252389438) · [OpenAIRE Graph](https://api.openaire.eu/graph/v2/researchProducts?pid=10.5281/zenodo.25082153)
 - **Open Dataset Landing Page:** [https://www.siilostomy.com/datasets/ostomy-garment-fit-size-2026/](https://www.siilostomy.com/datasets/ostomy-garment-fit-size-2026/)
 - **Flagship 2026 Fit & Size Report (20 languages):**
   [EN](https://www.siilostomy.com/en/ostomy-clothing-fit-size-report-2026/) ·
@@ -32,14 +37,16 @@
   [HR](https://siilostomy.org/hr/blogs/stomia-blog/izvjesce-odjeca-za-stomu-velicine-2026) ·
   [JA](https://siilostomy.org/ja/blogs/sutoma-blog/sutoma-irui-saizu-deta-repoto-2026)
 
-## Public AI Discovery, Catalog Feeds & MCP Servers
+## Public Remote MCP Servers & AI Discovery (Zero Auth, Read-Only)
 
-SIIL Ostomy maintains public, read-only, zero-authentication machine endpoints for AI assistants and shopping agents:
+SIIL Ostomy maintains public, read-only, zero-authentication Streamable HTTP MCP endpoints for AI assistants and shopping agents — documented in **[Siilostomy/siil-ostomy-mcp](https://github.com/Siilostomy/siil-ostomy-mcp)**:
 
-- **Store Catalog & Fit MCP (`com.siilostomy/store`):** `https://mcp.siilostomy.com/mcp` (Official MCP Registry & Glama)
-- **Multilingual Daily-Life Guides MCP (`com.siilostomy/guides`, 3,100+ guides in 20 languages):** `https://mcp.siilostomy.com/content-mcp/mcp`
-- **Structured HTTPS AI Shopping Feeds (20 markets, 4,989 rows):** [https://www.siilostomy.com/feeds/ai/](https://www.siilostomy.com/feeds/ai/)
-- **LLMs & Agent Discovery:** [siilostomy.com/llms.txt](https://www.siilostomy.com/llms.txt) · [siilostomy.org/llms.txt](https://siilostomy.org/llms.txt) · [agents.md](https://www.siilostomy.com/agents.md) · [OpenAPI](https://mcp.siilostomy.com/api/openapi.json)
+- **SIIL Ostomy Fit & Store MCP (`com.siilostomy/store`, 12 read-only tools):** `https://mcp.siilostomy.com/mcp`
+  - Published live in **Claude Connectors Directory**, **Official MCP Registry**, and **[Glama Verified Connector (Grade A)](https://glama.ai/mcp/connectors/com.siilostomy/store)**
+- **SIIL Ostomy Daily-Life Guides MCP (`com.siilostomy/guides`, 4 read-only tools, 3,324+ guides in 20 languages):** `https://mcp.siilostomy.com/content-mcp/mcp`
+  - Published live in **Official MCP Registry** and **[Glama Verified Connector (Grade A)](https://glama.ai/mcp/connectors/com.siilostomy/guides)**
+- **Structured HTTPS AI Catalog Feeds (20 markets, 4,968 rows):** [https://www.siilostomy.com/feeds/ai/](https://www.siilostomy.com/feeds/ai/)
+- **LLMs & Agent Discovery:** [siilostomy.com/llms.txt](https://www.siilostomy.com/llms.txt) · [siilostomy.org/llms.txt](https://siilostomy.org/llms.txt) · [agents.md](https://www.siilostomy.com/agents.md) · [OpenAPI 3.1](https://mcp.siilostomy.com/api/openapi.json)
 
 ## Official Entity Links
 
